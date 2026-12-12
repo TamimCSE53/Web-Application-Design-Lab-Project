@@ -1,0 +1,302 @@
+/* ==========================================================================
+   Job Companion — Post a Job Flow
+   ========================================================================== */
+
+.postjob-container {
+    width: min(900px, calc(100% - 32px));
+    margin: clamp(2rem, 5vw, 3.25rem) auto clamp(3rem, 6vw, 4.25rem);
+}
+
+.postjob-container--wide {
+    width: min(960px, calc(100% - 32px));
+}
+
+.postjob-heading {
+    margin-bottom: 1.5rem;
+}
+
+.postjob-heading h2 {
+    margin: 0 0 0.4rem;
+    color: var(--color-navy);
+    font-size: clamp(1.4rem, 3vw, 1.85rem);
+    font-weight: 700;
+}
+
+.postjob-heading p {
+    margin: 0;
+    color: var(--color-text-muted);
+}
+
+/* Step 1: Plan Selection */
+.plan-list {
+    display: grid;
+    gap: 1rem;
+    margin: 0;
+    padding: 0;
+    border: 0;
+}
+
+.plan-card {
+    display: flex;
+    align-items: flex-start;
+    gap: 1.25rem;
+    padding: 1.5rem;
+    background-color: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-md);
+    box-shadow: var(--shadow-sm);
+    cursor: pointer;
+}
+
+.plan-card:hover {
+    border-color: var(--color-primary);
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-md);
+}
+
+.plan-badge {
+    flex: 0 0 92px;
+    padding: 0.55rem 0.75rem;
+    border-radius: var(--radius-sm);
+    background-color: #475569;
+    color: #ffffff;
+    font-size: 1rem;
+    font-weight: 700;
+    text-align: center;
+}
+
+.plan-badge--accent {
+    background-color: var(--color-accent);
+}
+
+.plan-badge--primary {
+    background-color: var(--color-primary);
+}
+
+.plan-card__content {
+    flex: 1;
+    min-width: 0;
+}
+
+.plan-choice {
+    display: flex;
+    align-items: center;
+    gap: 0.65rem;
+    margin-bottom: 0.45rem;
+}
+
+.plan-choice input {
+    width: 18px;
+    height: 18px;
+    accent-color: var(--color-primary);
+}
+
+.plan-title {
+    color: var(--color-navy);
+    font-size: 1rem;
+    font-weight: 600;
+}
+
+.plan-card__content p,
+.plan-card__content ul {
+    margin: 0;
+    color: var(--color-text-muted);
+    font-size: 0.9rem;
+}
+
+.plan-card__content ul {
+    margin-top: 0.5rem;
+    padding-left: 1.25rem;
+}
+
+/* Step 2: Job Details Form */
+.job-details-card {
+    background-color: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-md);
+    padding: clamp(1.25rem, 3vw, 2rem);
+    box-shadow: var(--shadow-sm);
+}
+
+.account-prompt {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 0.5rem 0.85rem;
+    padding-bottom: 1.25rem;
+    border-bottom: 1px solid var(--color-border);
+}
+
+.account-prompt p {
+    margin: 0;
+    color: var(--color-text-muted);
+    font-size: 0.9rem;
+}
+
+.account-prompt a {
+    color: var(--color-primary);
+    font-size: 0.9rem;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.account-prompt a:hover {
+    text-decoration: underline;
+}
+
+.account-prompt .selected-plan {
+    margin-left: auto;
+    padding: 0.25rem 0.85rem;
+    border-radius: var(--radius-pill);
+    background-color: var(--color-accent-soft);
+    color: var(--color-accent-dark);
+    font-weight: 600;
+    font-size: 0.85rem;
+}
+
+.account-prompt .selected-plan:empty {
+    display: none;
+}
+
+.job-form {
+    display: grid;
+    gap: 1.75rem;
+    padding-top: 1.5rem;
+}
+
+.form-section {
+    min-width: 0;
+    margin: 0;
+    padding: 0;
+    border: 0;
+}
+
+.form-section legend {
+    float: none;
+    width: auto;
+    margin-bottom: 1rem;
+    color: var(--color-navy);
+    font-size: 1.1rem;
+    font-weight: 700;
+}
+
+.form-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1rem 1.25rem;
+}
+
+.form-field {
+    display: grid;
+    min-width: 0;
+    gap: 0.4rem;
+    color: #334155;
+    font-size: 0.85rem;
+    font-weight: 600;
+}
+
+.form-field input,
+.form-field select,
+.form-field textarea {
+    width: 100%;
+    min-width: 0;
+    min-height: 44px;
+    padding: 0.6rem 0.85rem;
+    border: 1px solid #cbd5e1;
+    border-radius: var(--radius-sm);
+    background-color: #f8fafc;
+    color: var(--color-text);
+    font-size: 0.92rem;
+    font-weight: 400;
+}
+
+.form-field textarea {
+    min-height: 120px;
+    resize: vertical;
+}
+
+.form-field input:focus,
+.form-field select:focus,
+.form-field textarea:focus {
+    background-color: var(--color-surface);
+    border-color: var(--color-primary);
+    outline: 2px solid rgba(37, 99, 235, 0.22);
+}
+
+.form-field-wide {
+    grid-column: 1 / -1;
+}
+
+.postjob-actions {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 0.85rem;
+    margin-top: 1.25rem;
+}
+
+.postjob-actions--between {
+    justify-content: space-between;
+    margin-top: 0;
+}
+
+.btn-submit-step {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    min-height: 44px;
+    padding: 0.65rem 1.5rem;
+    border: 0;
+    border-radius: var(--radius-pill);
+    background: linear-gradient(135deg, var(--color-primary) 0%, var(--color-primary-dark) 100%);
+    color: #ffffff;
+    font-size: 0.95rem;
+    font-weight: 600;
+    cursor: pointer;
+    box-shadow: 0 4px 12px rgba(37, 99, 235, 0.24);
+}
+
+.btn-submit-step:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 6px 16px rgba(37, 99, 235, 0.32);
+}
+
+.btn-back-step {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.45rem;
+    color: var(--color-text-muted);
+    font-size: 0.9rem;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.btn-back-step:hover {
+    color: var(--color-primary);
+}
+
+@media (max-width: 640px) {
+    .plan-card {
+        flex-direction: column;
+        gap: 0.85rem;
+        padding: 1.15rem;
+    }
+
+    .plan-badge {
+        flex: none;
+    }
+
+    .form-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .form-field-wide {
+        grid-column: auto;
+    }
+
+    .account-prompt .selected-plan {
+        margin-left: 0;
+    }
+}

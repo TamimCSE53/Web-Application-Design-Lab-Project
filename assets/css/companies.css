@@ -1,0 +1,115 @@
+/* ==========================================================================
+   Job Companion — Companies Directory Page
+   ========================================================================== */
+
+.companies-page {
+    background-color: var(--color-bg);
+    padding: clamp(2rem, 5vw, 3.5rem) 0;
+    min-height: 60vh;
+}
+
+.alpha-bar {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.35rem;
+    padding: 0.75rem;
+    background-color: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-md);
+    box-shadow: var(--shadow-sm);
+    margin-bottom: 1.75rem;
+}
+
+.alpha-bar a {
+    display: inline-grid;
+    place-items: center;
+    min-width: 34px;
+    min-height: 34px;
+    padding: 0 0.45rem;
+    border-radius: var(--radius-sm);
+    color: var(--color-nav);
+    font-size: 0.88rem;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.alpha-bar a:hover,
+.alpha-bar a[aria-current="true"] {
+    background-color: var(--color-primary);
+    color: #ffffff;
+}
+
+.companies-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 1.5rem;
+    margin-top: 1rem;
+}
+
+.company-group {
+    background-color: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-md);
+    overflow: hidden;
+    box-shadow: var(--shadow-sm);
+}
+
+.company-group:hover {
+    border-color: #cbd5e1;
+    transform: translateY(-3px);
+    box-shadow: var(--shadow-md);
+}
+
+.company-group__header {
+    margin: 0;
+    padding: 0.85rem 1.1rem;
+    background-color: #f8fafc;
+    border-bottom: 1px solid var(--color-border);
+    color: var(--color-navy);
+    font-size: 0.85rem;
+    font-weight: 700;
+    letter-spacing: 0.03em;
+}
+
+.company-group__list {
+    list-style: none;
+    margin: 0;
+    padding: 0.9rem 1.1rem;
+    display: grid;
+    gap: 0.45rem;
+}
+
+.company-group__list li {
+    font-size: 0.9rem;
+    color: var(--color-nav);
+    font-weight: 500;
+    cursor: pointer;
+}
+
+.company-group__list li:hover {
+    color: var(--color-primary);
+}
+
+/* ==========================================================================
+   Responsive Breakpoints
+   ========================================================================== */
+
+@media (max-width: 1199.98px) {
+    .companies-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 767.98px) {
+    .companies-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 1rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .companies-grid {
+        grid-template-columns: 1fr;
+    }
+}

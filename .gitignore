@@ -1,0 +1,15 @@
+# Dependencies & local tooling
+node_modules/
+
+# OS & editor artifacts
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Build / preview artifacts
+dist/
+.vercel/
+.netlify/

@@ -1,0 +1,164 @@
+/* ==========================================================================
+   Job Companion — Help Center & FAQ Page
+   ========================================================================== */
+
+.help-page {
+    background-color: var(--color-bg);
+    padding: clamp(2rem, 5vw, 3.5rem) 0;
+}
+
+.help-grid {
+    display: grid;
+    grid-template-columns: 240px minmax(0, 1fr);
+    gap: 2.5rem;
+    align-items: start;
+}
+
+.help-nav-card {
+    position: sticky;
+    top: 90px;
+    display: flex;
+    flex-direction: column;
+    gap: 0.45rem;
+    padding: 1.25rem;
+    background-color: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-md);
+    box-shadow: var(--shadow-sm);
+}
+
+.help-nav-card__heading {
+    margin: 0.9rem 0 0.25rem;
+    font-size: 0.72rem;
+    font-weight: 700;
+    color: var(--color-text-muted);
+    letter-spacing: 0.06em;
+}
+
+.help-nav-card__heading:first-child {
+    margin-top: 0;
+}
+
+.help-nav-card a {
+    color: var(--color-nav);
+    font-size: 0.92rem;
+    font-weight: 600;
+    text-decoration: none;
+    padding: 0.2rem 0;
+}
+
+.help-nav-card a:hover {
+    color: var(--color-primary);
+}
+
+.help-content h2 {
+    margin: 0 0 1.5rem;
+    font-size: clamp(1.5rem, 3vw, 2rem);
+    font-weight: 700;
+    color: var(--color-navy);
+}
+
+.faq-section {
+    margin-bottom: 2.25rem;
+}
+
+.faq-section h3 {
+    margin: 0 0 1rem;
+    font-size: 0.8rem;
+    font-weight: 700;
+    color: var(--color-text-muted);
+    letter-spacing: 0.06em;
+}
+
+.faq-item {
+    margin-bottom: 0.75rem;
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-md);
+    background-color: var(--color-surface);
+    box-shadow: var(--shadow-sm);
+    overflow: hidden;
+}
+
+.faq-item summary {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    padding: 1rem 1.25rem;
+    font-size: 1rem;
+    font-weight: 600;
+    color: var(--color-navy);
+    cursor: pointer;
+}
+
+.faq-item summary::-webkit-details-marker {
+    display: none;
+}
+
+.faq-item summary::after {
+    content: "+";
+    flex: 0 0 30px;
+    width: 30px;
+    height: 30px;
+    display: grid;
+    place-items: center;
+    border-radius: 50%;
+    background-color: var(--color-primary-soft);
+    color: var(--color-primary);
+    font-size: 1.15rem;
+    font-weight: 600;
+}
+
+.faq-item[open] summary::after {
+    content: "−";
+    background-color: var(--color-primary);
+    color: #ffffff;
+}
+
+.faq-item summary:hover {
+    color: var(--color-primary);
+}
+
+.faq-answer {
+    padding: 0 1.25rem 1.15rem;
+    border-top: 1px solid #f1f5f9;
+    color: var(--color-text-muted);
+    font-size: 0.92rem;
+    animation: faq-open 180ms ease-out;
+}
+
+.faq-answer p {
+    margin: 0.85rem 0 0;
+}
+
+@keyframes faq-open {
+    from {
+        opacity: 0;
+        transform: translateY(-4px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@media (max-width: 991.98px) {
+    .help-grid {
+        grid-template-columns: 1fr;
+        gap: 1.75rem;
+    }
+
+    .help-nav-card {
+        position: static;
+        flex-direction: row;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 0.5rem 1.15rem;
+    }
+
+    .help-nav-card__heading {
+        width: 100%;
+        margin: 0.5rem 0 0;
+    }
+}
