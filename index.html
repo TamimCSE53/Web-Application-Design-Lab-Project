@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="en" data-base=".">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Job Companion — Find freelance opportunities, browse verified candidates and companies, or post a job listing.">
+    <title>Job Companion — Career Portal &amp; Freelance Marketplace</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkcmfRyVX3pBnMFcV7oQPJkl9QevSCWr3W6A==" crossorigin="anonymous" referrerpolicy="no-referrer">
+    <link rel="stylesheet" href="assets/css/main.css">
+    <link rel="stylesheet" href="assets/css/home.css">
+    <script defer src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+    <script defer src="assets/js/main.js"></script>
+</head>
+<body>
+    <header class="site-header">
+        <nav class="navbar navbar-expand-lg" aria-label="Main navigation">
+            <div class="container">
+                <a class="navbar-brand brand-logo" href="index.html" aria-label="Job Companion Home">
+                    <span class="brand-logo__mark"><i class="fa-solid fa-briefcase" aria-hidden="true"></i></span>
+                    <span class="brand-logo__text">Job<span>Companion</span></span>
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar" aria-controls="mainNavbar" aria-expanded="false" aria-label="Toggle navigation">
+                    <i class="fas fa-bars" aria-hidden="true"></i>
+                </button>
+                <div class="collapse navbar-collapse" id="mainNavbar">
+                    <ul class="navbar-nav ms-auto mb-2 mb-lg-0 align-items-lg-center">
+                        <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" id="candidatesDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">Candidates</a>
+                            <ul class="dropdown-menu" aria-labelledby="candidatesDropdown">
+                                <li><a class="dropdown-item" href="pages/candidates.html">Browse Candidates</a></li>
+                                <li><a class="dropdown-item" href="pages/companies.html">Browse Companies</a></li>
+                                <li><a class="dropdown-item" href="#latest-jobs">Job Listing</a></li>
+                                <li><a class="dropdown-item" href="#categories">Job Categories</a></li>
+                                <li><a class="dropdown-item" href="pages/signup.html">Submit Resume</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" id="companiesDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">Companies</a>
+                            <ul class="dropdown-menu" aria-labelledby="companiesDropdown">
+                                <li><a class="dropdown-item" href="pages/companies.html">Browse Companies</a></li>
+                                <li><a class="dropdown-item" href="pages/post-job.html">Post a Job</a></li>
+                                <li><a class="dropdown-item" href="pages/post-job-details.html">Employer Dashboard</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" id="pagesDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">Pages</a>
+                            <ul class="dropdown-menu" aria-labelledby="pagesDropdown">
+                                <li><a class="dropdown-item" href="pages/help.html">Need Help?</a></li>
+                                <li><a class="dropdown-item" href="pages/contact.html">Contact Us</a></li>
+                                <li><a class="dropdown-item" href="pages/post-job.html">Pricing Plans</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item ms-lg-3 mt-2 mt-lg-0">
+                            <div class="nav-actions">
+                                <a class="btn-nav-primary" href="pages/post-job.html">Post a Job</a>
+                                <a class="btn-nav-secondary" href="pages/login.html">Log In</a>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero-section" id="about">
+            <div class="container hero-content">
+                <span class="hero-eyebrow"><i class="fa-solid fa-sparkles" aria-hidden="true"></i> Your Trusted Career &amp; Freelance Platform</span>
+                <h1>Over <span class="hero-highlight">100,000<sup>+</sup></span> Jobs Are Waiting For You</h1>
+                <p class="hero-description">
+                    Introducing Job Companion, your go-to platform for freelance and full-time opportunities.
+                    Connect seamlessly with global teams, showcase your expertise, and discover roles across
+                    engineering, design, marketing, and more.
+                </p>
+                <div class="hero-search-wrapper">
+                    <div class="search-container" role="search">
+                        <input type="search" class="search-box" placeholder="Search jobs by title, skill, or role..." aria-label="Search jobs">
+                        <button type="button" class="search-button" aria-label="Search jobs">
+                            <i class="fas fa-search" aria-hidden="true"></i>
+                            <span>Search</span>
+                        </button>
+                    </div>
+                </div>
+                <div class="hero-stats">
+                    <span><i class="fa-solid fa-circle-check" aria-hidden="true"></i> 100k+ Active Listings</span>
+                    <span><i class="fa-solid fa-building" aria-hidden="true"></i> 12,000+ Hiring Companies</span>
+                    <span><i class="fa-solid fa-users" aria-hidden="true"></i> 680k+ Verified Candidates</span>
+                </div>
+            </div>
+        </section>
+
+        <section class="container section-block">
+            <div class="section-header">
+                <h2>Featured Freelancers</h2>
+                <a class="section-link" href="pages/candidates.html">VIEW ALL CANDIDATES <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+            </div>
+
+            <div class="freelancer-table-card" id="freelancers-table">
+                <div class="freelancer-table-card__header">
+                    <h3>Monthly Best Freelancers</h3>
+                    <span class="table-hint">Click any column header to sort</span>
+                </div>
+                <div class="freelancer-table-card__body">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>ID <span class="icon-arrow" aria-hidden="true">↑</span></th>
+                                <th>Freelancer <span class="icon-arrow" aria-hidden="true">↑</span></th>
+                                <th>Location <span class="icon-arrow" aria-hidden="true">↑</span></th>
+                                <th>Joined Date <span class="icon-arrow" aria-hidden="true">↑</span></th>
+                                <th>Specialty <span class="icon-arrow" aria-hidden="true">↑</span></th>
+                                <th>Earned <span class="icon-arrow" aria-hidden="true">↑</span></th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>1</td>
+                                <td><img src="assets/images/candidates/candidate03.jpg" alt="Zinzu Chan Lee">Zinzu Chan Lee</td>
+                                <td>Seoul</td>
+                                <td>17 Dec, 2024</td>
+                                <td><span class="status delivered">Web Designer</span></td>
+                                <td><strong>$1,428.90</strong></td>
+                            </tr>
+                            <tr>
+                                <td>2</td>
+                                <td><img src="assets/images/candidates/candidate08.jpg" alt="Jeet Saru">Jeet Saru</td>
+                                <td>Kathmandu</td>
+                                <td>27 Aug, 2023</td>
+                                <td><span class="status cancelled">3D Artist</span></td>
+                                <td><strong>$5,350.50</strong></td>
+                            </tr>
+                            <tr>
+                                <td>3</td>
+                                <td><img src="assets/images/candidates/candidate01.jpg" alt="Sonal Gharti">Sonal Gharti</td>
+                                <td>Tokyo</td>
+                                <td>14 Mar, 2023</td>
+                                <td><span class="status shipped">Video Editor</span></td>
+                                <td><strong>$3,210.40</strong></td>
+                            </tr>
+                            <tr>
+                                <td>4</td>
+                                <td><img src="assets/images/candidates/candidate12.jpg" alt="Alson GC">Alson GC</td>
+                                <td>New Delhi</td>
+                                <td>25 May, 2023</td>
+                                <td><span class="status delivered">Photographer</span></td>
+                                <td><strong>$1,149.70</strong></td>
+                            </tr>
+                            <tr>
+                                <td>5</td>
+                                <td><img src="assets/images/candidates/candidate05.jpg" alt="Sarita Limbu">Sarita Limbu</td>
+                                <td>Paris</td>
+                                <td>23 Apr, 2023</td>
+                                <td><span class="status pending">Graphic Designer</span></td>
+                                <td><strong>$1,399.99</strong></td>
+                            </tr>
+                            <tr>
+                                <td>6</td>
+                                <td><img src="assets/images/candidates/candidate02.jpg" alt="Alex Gonley">Alex Gonley</td>
+                                <td>London</td>
+                                <td>23 Apr, 2023</td>
+                                <td><span class="status cancelled">Photographer</span></td>
+                                <td><strong>$4,399.99</strong></td>
+                            </tr>
+                            <tr>
+                                <td>7</td>
+                                <td><img src="assets/images/candidates/candidate13.jpg" alt="Tariq Rahman">Tariq Rahman</td>
+                                <td>New York</td>
+                                <td>20 May, 2023</td>
+                                <td><span class="status delivered">Web Designer</span></td>
+                                <td><strong>$2,399.99</strong></td>
+                            </tr>
+                            <tr>
+                                <td>8</td>
+                                <td><img src="assets/images/candidates/candidate04.jpg" alt="Aayat Ali Khan">Aayat Ali Khan</td>
+                                <td>Islamabad</td>
+                                <td>28 Feb, 2023</td>
+                                <td><span class="status pending">Copywriter</span></td>
+                                <td><strong>$849.70</strong></td>
+                            </tr>
+                            <tr>
+                                <td>9</td>
+                                <td><img src="assets/images/candidates/candidate11.jpg" alt="KM Jakaria">KM Jakaria</td>
+                                <td>Dhaka</td>
+                                <td>22 Dec, 2023</td>
+                                <td><span class="status shipped">Cloud Engineer</span></td>
+                                <td><strong>$2,649.99</strong></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <section class="services-section" id="categories">
+            <div class="container">
+                <div class="services-section__header">
+                    <h2 class="services-section__heading">Explore by Category</h2>
+                    <p class="services-section__sub">Discover high-demand opportunities across every major industry.</p>
+                </div>
+                <div class="services-grid">
+                    <button type="button" class="service-card"><i class="category-icon fa-solid fa-coins" aria-hidden="true"></i><h3>Finance</h3><p>4,286 Jobs</p></button>
+                    <button type="button" class="service-card"><i class="category-icon fa-solid fa-helmet-safety" aria-hidden="true"></i><h3>Construction</h3><p>458 Jobs</p></button>
+                    <button type="button" class="service-card"><i class="category-icon fa-solid fa-truck-fast" aria-hidden="true"></i><h3>Logistics</h3><p>1,865 Jobs</p></button>
+                    <button type="button" class="service-card"><i class="category-icon fa-solid fa-palette" aria-hidden="true"></i><h3>Art / Design</h3><p>5,286 Jobs</p></button>
+                    <button type="button" class="service-card"><i class="category-icon fa-solid fa-bullhorn" aria-hidden="true"></i><h3>Sales / Marketing</h3><p>2,428 Jobs</p></button>
+                    <button type="button" class="service-card"><i class="category-icon fa-solid fa-flask" aria-hidden="true"></i><h3>Science</h3><p>496 Jobs</p></button>
+                    <button type="button" class="service-card"><i class="category-icon fa-solid fa-microchip" aria-hidden="true"></i><h3>Technology</h3><p>4,946 Jobs</p></button>
+                    <button type="button" class="service-card"><i class="category-icon fa-solid fa-heart-pulse" aria-hidden="true"></i><h3>Healthcare</h3><p>2,619 Jobs</p></button>
+                    <button type="button" class="service-card"><i class="category-icon fa-solid fa-graduation-cap" aria-hidden="true"></i><h3>Education</h3><p>3,496 Jobs</p></button>
+                    <button type="button" class="service-card"><i class="category-icon fa-solid fa-utensils" aria-hidden="true"></i><h3>Food Service</h3><p>14,496 Jobs</p></button>
+                </div>
+            </div>
+        </section>
+
+        <section class="container section-block" id="latest-jobs">
+            <div class="section-header">
+                <h2>Latest Jobs</h2>
+                <a class="section-link" href="pages/post-job.html">POST A JOB <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+            </div>
+
+            <div class="jobs-list">
+                <article class="job-card">
+                    <div class="job-card__media">
+                        <img src="assets/images/backgrounds/job-workspace.jpg" alt="3D Artist studio workspace" loading="lazy">
+                    </div>
+                    <div class="job-card__body">
+                        <div>
+                            <div class="job-card__meta">
+                                <span class="job-badge">Contract</span>
+                                <span>Remote · $45–$65/hr</span>
+                            </div>
+                            <h3>Need Urgent 3D Artist</h3>
+                            <p>We are seeking an experienced 3D Artist proficient in Blender or Maya to model, texture, and render product environments for an upcoming interactive launch.</p>
+                        </div>
+                        <div class="job-card__footer">
+                            <small>Last updated just now</small>
+                            <a href="pages/login.html" class="btn btn-primary job-apply-btn">Apply Now</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="job-card">
+                    <div class="job-card__media">
+                        <img src="assets/images/backgrounds/job-team.jpg" alt="Full-Stack development team collaborating" loading="lazy">
+                    </div>
+                    <div class="job-card__body">
+                        <div>
+                            <div class="job-card__meta">
+                                <span class="job-badge">Full-time</span>
+                                <span>Dhaka / Hybrid · Competitive</span>
+                            </div>
+                            <h3>Need Full-Stack Developer</h3>
+                            <p>Join our engineering team to build responsive web applications using modern HTML, CSS, JavaScript, REST APIs, and relational databases with strong focus on UX.</p>
+                        </div>
+                        <div class="job-card__footer">
+                            <small>Last updated 2 hours ago</small>
+                            <a href="pages/login.html" class="btn btn-primary job-apply-btn">Apply Now</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="job-card">
+                    <div class="job-card__media">
+                        <img src="assets/images/backgrounds/banner-laptop.png" alt="Junior developer workstation" loading="lazy">
+                    </div>
+                    <div class="job-card__body">
+                        <div>
+                            <div class="job-card__meta">
+                                <span class="job-badge">Full-time</span>
+                                <span>Remote · Entry Level</span>
+                            </div>
+                            <h3>Need Junior Frontend Developer</h3>
+                            <p>Great opportunity for recent CS graduates to work alongside senior designers and engineers creating accessible, mobile-first interfaces and reusable UI components.</p>
+                        </div>
+                        <div class="job-card__footer">
+                            <small>Last updated today</small>
+                            <a href="pages/login.html" class="btn btn-primary job-apply-btn">Apply Now</a>
+                        </div>
+                    </div>
+                </article>
+            </div>
+
+            <nav class="pagination-bar" aria-label="Jobs pagination">
+                <button type="button" class="page-nav-btn" data-page="prev">&lt; PREV</button>
+                <div class="page-numbers">
+                    <a href="#" class="page-num is-active" aria-current="page">1</a>
+                    <a href="#" class="page-num">2</a>
+                    <a href="#" class="page-num">3</a>
+                    <a href="#" class="page-num">4</a>
+                    <a href="#" class="page-num">5</a>
+                </div>
+                <button type="button" class="page-nav-btn" data-page="next">NEXT &gt;</button>
+            </nav>
+        </section>
+
+        <section class="cta-banner">
+            <div class="container cta-banner__content">
+                <h2>LOOKING FOR A JOB?</h2>
+                <p>Join thousands of employers and earn what you deserve.</p>
+                <a href="pages/signup.html" class="cta-banner__btn">GET STARTED NOW</a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <div class="site-footer__top">
+                <a class="brand-logo brand-logo--light" href="index.html" aria-label="Job Companion Home">
+                    <span class="brand-logo__mark"><i class="fa-solid fa-briefcase" aria-hidden="true"></i></span>
+                    <span class="brand-logo__text">Job<span>Companion</span></span>
+                </a>
+                <nav class="site-footer__nav" aria-label="Footer quick links">
+                    <a href="index.html">HOME</a>
+                    <a href="#about">ABOUT</a>
+                    <a href="#latest-jobs">BROWSE JOBS</a>
+                    <a href="pages/candidates.html">BROWSE CANDIDATES</a>
+                    <a href="pages/contact.html">CONTACT</a>
+                </nav>
+            </div>
+            <hr class="site-footer__divider">
+            <div class="site-footer__grid">
+                <div>
+                    <p class="site-footer__heading">About</p>
+                    <ul class="site-footer__links">
+                        <li><a href="pages/companies.html">Company</a></li>
+                        <li><a href="pages/companies.html">Our Partners</a></li>
+                        <li><a href="pages/help.html">FAQ</a></li>
+                        <li><a href="pages/post-job.html">Pricing</a></li>
+                        <li><a href="pages/help.html">Help Center</a></li>
+                        <li><a href="pages/candidates.html">Team</a></li>
+                        <li><a href="pages/contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <p class="site-footer__heading">For Candidates</p>
+                    <ul class="site-footer__links">
+                        <li><a href="#latest-jobs">Browse Jobs</a></li>
+                        <li><a href="#categories">Browse Categories</a></li>
+                        <li><a href="pages/signup.html">Submit Resume</a></li>
+                        <li><a href="pages/login.html">Candidate Dashboard</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <p class="site-footer__heading">For Companies</p>
+                    <ul class="site-footer__links">
+                        <li><a href="pages/candidates.html">Browse Candidates</a></li>
+                        <li><a href="pages/post-job-details.html">Company Dashboard</a></li>
+                        <li><a href="pages/post-job.html">Add A Job</a></li>
+                        <li><a href="pages/post-job.html">Packages</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <p class="site-footer__heading">Follow Us</p>
+                    <div class="site-footer__social">
+                        <a href="#!" aria-label="Twitter"><i class="fa-brands fa-square-twitter" aria-hidden="true"></i></a>
+                        <a href="#!" aria-label="Facebook"><i class="fa-brands fa-square-facebook" aria-hidden="true"></i></a>
+                        <a href="#!" aria-label="YouTube"><i class="fa-brands fa-square-youtube" aria-hidden="true"></i></a>
+                        <a href="#!" aria-label="Instagram"><i class="fa-brands fa-square-instagram" aria-hidden="true"></i></a>
+                        <a href="#!" aria-label="LinkedIn"><i class="fa-brands fa-linkedin" aria-hidden="true"></i></a>
+                    </div>
+                    <p class="site-footer__heading">Subscribe Us</p>
+                    <p class="site-footer__subscribe-copy">Get weekly job alerts, featured talent picks, and hiring tips straight to your inbox.</p>
+                    <form class="subscribe-form" action="#" method="post">
+                        <input type="email" placeholder="Your email" aria-label="Email address for newsletter" required>
+                        <button type="submit" aria-label="Subscribe to newsletter"><i class="fa-solid fa-right-long" aria-hidden="true"></i></button>
+                    </form>
+                </div>
+            </div>
+            <hr class="site-footer__divider">
+            <div class="site-footer__bottom">
+                <p class="site-footer__copyright">&copy; 2026 <a href="index.html">Job Companion</a>. Web Application Design Project (CSE 256, UITS).</p>
+                <div class="site-footer__legal">
+                    <a href="pages/help.html">PRIVACY POLICY</a>
+                    <a href="pages/help.html">TERMS OF SERVICE</a>
+                    <a href="pages/help.html">CONDITIONS</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
